@@ -1,0 +1,11 @@
+name: maxd5213-rental
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - streamlit>=1.45,<2.0
+      - pandas>=2.2.3,<3.0
+      - numpy>=2.0,<3.0
+      - pyarrow>=20.0,<27.0
